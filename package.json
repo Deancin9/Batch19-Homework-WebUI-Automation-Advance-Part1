@@ -1,0 +1,12 @@
+{
+  "name": "belajar-bareng-automation",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "mocha test --timeout 120000",
+    "test:sanity": "mocha test --grep Sanity --timeout 120000"
+  },
+  "devDependencies": {
+    "mocha": "^11.0.0",
+    "selenium-webdriver": "^4.25.0"
+  }
+}
