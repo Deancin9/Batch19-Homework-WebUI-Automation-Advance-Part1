@@ -20,9 +20,9 @@ describe('Login Belajar Bareng', function () {
   }
 
   async function assertLoginFailed() {
-    await driver.sleep(3000); // beri waktu server merespons
+    await driver.sleep(3000);
     try {
-      await driver.switchTo().alert().accept(); // jika error muncul sebagai alert
+      await driver.switchTo().alert().accept();
     } catch (e) {
       if (e.name !== 'NoSuchAlertError') throw e;
     }
@@ -31,8 +31,7 @@ describe('Login Belajar Bareng', function () {
   }
 
   before(async function () {
-    driver = await buildDriver();
-    // server onrender bisa "tidur", tunggu sampai bangun
+    driver = await buildDriver()
     await driver.get(URL);
     await driver.wait(until.elementLocated(signInButton), 90000);
   });
